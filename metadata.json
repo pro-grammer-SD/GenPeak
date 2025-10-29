@@ -1,0 +1,5 @@
+{
+  "name": "AI Code Generator",
+  "description": "An application to generate code snippets in various languages using the Gemini API. Features syntax highlighting, copy-to-clipboard functionality, and smooth animations.",
+  "requestFramePermissions": []
+}
